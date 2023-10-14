@@ -1,14 +1,13 @@
-# Mechanics of materials
 Mechanics of materials is a branch of mechanics that uses the principle of equilibrium to estimate the strains and stresses on a structure.
 
-## The principle of equilibrium
+# The principle of equilibrium
 The principle of equilibrium comes from Newton's second law of motion in the case of a null acceleration :
 
 $$\overrightarrow{F} = m \times \overrightarrow{a} = \overrightarrow{0}$$
 
 It states that equilibrium is achieved when the forces applied on a system compensates together.
 
-## Strains and Stresses
+# Strains and Stresses
 
 When a load is applied on a structure, it creates strains and stresses on this structure.
 
