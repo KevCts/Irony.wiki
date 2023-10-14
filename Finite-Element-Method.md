@@ -4,3 +4,6 @@ The system we study is reduced to several smaller systems called finite elements
 
 # How do we use it for mechanics of materials ?
 
+The idea of Finite Element Method is to reduce the system to generalized springs : 
+
+$$ K \times \overrightarrow{U} = \overrightarrow{F} $$
