@@ -1,6 +1,6 @@
 # Welcome to IronyWiki
 
-Irony is an implementation of the [[Finite Element Method]] using the rust programming language made to solve [[statics]] problems.
+Irony is an implementation of the [[Finite Element Method]] using the rust programming language made to solve [[mechanics of materials]] problems.
 
 ## How does it work ?
 
